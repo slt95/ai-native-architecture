@@ -1,27 +1,61 @@
-# AI-Native Architecture
+# AI-Native System Architecture
 
-This repository documents structural thinking and experimentation around building AI-native applications.
+This repository documents architectural thinking and system design experiments for building AI-native applications.
 
-## Focus Areas
+## Core Direction
+
+The focus is on structured, production-oriented AI system design rather than isolated model experiments.
+
+Key themes:
 
 - Multi-model routing (reasoning vs execution separation)
-- LLM orchestration strategies
+- Eligibility gating and threshold-based filtering
+- Dual-tower semantic recall strategies
+- Bilateral ranking and satisfaction modeling
+- Diversity-constrained final selection
+- Compensation mechanisms for multi-dimensional trade-offs
 - Context management in large-scale codebases
-- Backend restructuring for AI-first products
-- Production deployment considerations
 
-## Current Work
+---
 
-Currently developing a private AI-driven social matching platform.
+## Current Project Context
 
-Core product code remains private during early commercial development.
-This repository serves as an architectural thinking layer and experimentation space.
+I am currently developing a private AI-driven social matching platform.
+
+The core product codebase remains private during early commercial development.
+
+This repository serves as:
+
+- An architectural design layer
+- A system experimentation notebook
+- A structural documentation space
+
+---
+
+## Matching Framework (REMF)
+
+A structured bilateral compatibility optimization framework:
+
+Reciprocal Eligibility Matching Framework (REMF)
+
+Core ideas include:
+
+- Hard constraint filtering
+- Vector-based eligibility gating
+- Dual-tower candidate recall
+- Bilateral satisfaction scoring
+- Compensation-aware ranking
+- Long-term equilibrium preservation
+
+Whitepaper: `REMF_Reciprocal_Eligibility_Matching_Framework_Whitepaper.pdf`
+
+---
 
 ## Development Environment
 
 Primary development tool: Cursor  
-Usage: daily, system-level development and architecture design.
+Usage: daily system-level architecture design and iteration.
 
 ---
 
-More updates will be added as the system evolves.
+This repository will evolve alongside the product as experimentation continues.
